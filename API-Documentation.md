@@ -1,7 +1,7 @@
 # API 명세
 > iOS Online API Documentation
 
-base_url : #
+base_url : https://hakju-online-store.herokuapp.com/
 
 ## 제품 목록 불러오기 
 | Path            | Method | Description                                                      |
